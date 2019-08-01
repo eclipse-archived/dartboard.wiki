@@ -1,6 +1,15 @@
 The Eclipse tooling is based on the https://github.com/dart-lang/sdk/tree/master/pkg/analysis_server[Dart analysis server] and https://projects.eclipse.org/projects/technology.lsp4e[LSP4E].
 
-See the https://github.com/dart-lang/sdk/blob/master/pkg/analysis_server/tool/lsp_spec/README.md[Dart analysis server readme] for the current status of the server.
+See the https://github.com/dart-lang/sdk/blob/master/pkg/analysis_server/tool/lsp_spec/README.md[Dart analysis server README] for the current status of the server.
+
+= Setting up
+
+Due to the project being an Eclipse plugin, it is recommended to use the Eclipse IDE to develop the plugin.
+
+The following steps should get you all set up for development.
+If you encounter any problems on the way, feel free to ask on the https://accounts.eclipse.org/mailing-list/dartboard-dev[dartboard-dev] mailing list or https://github.com/eclipse/dartboard/issues/new[open an issue].
+
+It is recommended to use at least Eclipse version 2019-06.
 
 === Get Started
 
@@ -34,3 +43,4 @@ For logging we use the logback library.
 You can install these from the `Install new software...` dialog:
 
 - `m2e - slf4j over logback logging (Optional)`
+
