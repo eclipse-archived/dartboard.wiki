@@ -13,13 +13,18 @@ It is recommended to use at least Eclipse version 2019-06.
 
 === Get Started
 
-- Clone this repository `git clone git@github.com:eclipse/dartboard.git`
-- Change to the cloned directory `dartboard` and run `mvn clean verify`
-- Add the local update site from `org.eclipse.dartboard.update/target/repository/` via the *Help*-> *Install New Software...* menu entry in the Eclipse IDE
-- Install the listed plugin
-- Create or import a `.dart` file and start editing it
+1. Clone this repository `git clone git@github.com:eclipse/dartboard.git`
+2. Import the projects to the Workspace in Eclipse
+3. Wait for the project build to finish
+4. Right click on `org.eclipse.dartboard`, choose _Run As_ and run it as an _Eclipse Application_
 
-NOTE: If you have troubles with compilation and/or running try to install the necessary dependencies as described below.
+NOTE: If you have troubles with compilation and/or running try to install the 
+necessary dependencies as described below.
+
+TIP: The project `org.eclipse.dartboard.tests` is only required if you work with tests.
+It might show dependency errors on first import as it requires different plugins to compile.
+To circumvent this you can right click on the project and choose _Close project_.
+See the https://github.com/eclipse/dartboard/wiki/Testing[Testing] section.
 
 === Installing the dependencies
 
