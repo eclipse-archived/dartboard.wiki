@@ -1,1 +1,14 @@
 Welcome to the Dartboard wiki.
+
+Dartboard is an Eclipse plugin for https://dart.dev/[Dart] and https://flutter.dev/[Flutter] development. 
+For updates on new releases follow https://twitter.com/DartEclipse[@DartEclipse] on twitter.
+
+== Installation
+
+Download and install at least Dart 2.2. from the https://dart.dev/get-dart[Dart download page].
+
+Check by running `$ dart --version` after installation.
+
+Install the Eclipse https://marketplace.eclipse.org/content/dartboard[plugin from the Marketplace] or use the http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=4711459[image:https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png[]] button.
+
+Alternatively there are p2 updatesites available at https://download.eclipse.org/dartboard/.
