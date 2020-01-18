@@ -1,5 +1,3 @@
-# Update Sites
-
 The official Dartboard update sites are located at https://download.eclipse.org/dartboard/.
 
 These consist of:
